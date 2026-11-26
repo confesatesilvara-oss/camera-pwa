@@ -1,0 +1,27 @@
+{
+  "name": "camera-pwa",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "icons": "pwa-assets-generator",
+    "e2e:offline": "node tests/offline.e2e.mjs",
+    "deploy": "sh scripts/deploy.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@vite-pwa/assets-generator": "^2.0.0",
+    "@vitest/coverage-v8": "^3.2.7",
+    "jsdom": "^31.0.1",
+    "playwright-core": "^1.65.1",
+    "typescript": "^7.0.2",
+    "vite": "^6.4.6",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^3.2.7"
+  }
+}

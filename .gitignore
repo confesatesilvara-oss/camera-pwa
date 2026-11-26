@@ -1,0 +1,8 @@
+node_modules
+dist
+coverage
+dev-dist
+scripts/.raw
+.claude
+*.png.tmp
+offline.png
